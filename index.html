@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peran Pancasila dalam Bernegara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .slide-in {
+            animation: slideIn 0.5s ease-out;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(-30px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-red-50 via-white to-yellow-50 min-h-screen">
+    <header class="bg-gradient-to-r from-red-600 to-red-700 text-white py-6 shadow-lg">
+        <div class="container mx-auto px-6">
+            <h1 class="text-3xl font-bold text-center">🇮🇩 Peran Pancasila dalam Bernegara</h1>
+            <p class="text-center mt-2 text-red-100">Memahami Dasar Negara Indonesia</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-8">
+        <!-- Navigation Menu -->
+        <nav class="mb-8">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="showSection('overview')" class="nav-btn bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                    📖 Pengantar
+                </button>
+                <button onclick="showSection('sila')" class="nav-btn bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                    ⭐ Lima Sila
+                </button>
+                <button onclick="showSection('roles')" class="nav-btn bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                    🏛️ Peran dalam Negara
+                </button>
+                <button onclick="showSection('implementation')" class="nav-btn bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                    ⚖️ Implementasi
+                </button>
+                <button onclick="showSection('quiz')" class="nav-btn bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                    🧠 Kuis
+                </button>
+            </div>
+        </nav>
+
+        <!-- Overview Section -->
+        <section id="overview" class="content-section fade-in">
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="text-3xl mr-3">🇮🇩</span>
+                    Apa itu Pancasila?
+                </h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            Pancasila adalah dasar negara Republik Indonesia yang terdiri dari lima sila atau prinsip fundamental. Pancasila berfungsi sebagai ideologi negara, pandangan hidup bangsa, dan sumber dari segala sumber hukum.
+                        </p>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h3 class="font-semibold text-blue-800 mb-2">Fungsi Utama Pancasila:</h3>
+                            <ul class="text-blue-700 space-y-1">
+                                <li>• Dasar negara dan ideologi bangsa</li>
+                                <li>• Panduan dalam kehidupan berbangsa</li>
+                                <li>• Sumber nilai moral dan etika</li>
+                                <li>• Pemersatu keberagaman Indonesia</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-br from-red-100 to-yellow-100 p-6 rounded-lg">
+                        <h3 class="font-semibold text-gray-800 mb-4 text-center">Lambang Garuda Pancasila</h3>
+                        <div class="text-center text-6xl mb-4">🦅</div>
+                        <p class="text-sm text-gray-600 text-center">
+                            Garuda Pancasila melambangkan kekuatan dan keagungan bangsa Indonesia dengan lima simbol yang mewakili setiap sila Pancasila.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lima Sila Section -->
+        <section id="sila" class="content-section hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="text-3xl mr-3">⭐</span>
+                    Lima Sila Pancasila
+                </h2>
+                <div class="space-y-6">
+                    <div class="sila-card bg-gradient-to-r from-yellow-100 to-yellow-200 p-6 rounded-lg hover-scale cursor-pointer" onclick="toggleSilaDetail(1)">
+                        <div class="flex items-center mb-3">
+                            <span class="text-3xl mr-4">⭐</span>
+                            <h3 class="text-xl font-semibold text-gray-800">Sila Pertama</h3>
+                        </div>
+                        <p class="font-medium text-gray-700">Ketuhanan Yang Maha Esa</p>
+                        <div id="detail-1" class="hidden mt-4 p-4 bg-white rounded-lg">
+                            <p class="text-gray-600 mb-2"><strong>Makna:</strong> Mengakui adanya Tuhan dan menghormati kebebasan beragama</p>
+                            <p class="text-gray-600"><strong>Implementasi:</strong> Toleransi antar umat beragama, kebebasan ibadah, dan nilai-nilai ketuhanan dalam kehidupan berbangsa</p>
+                        </div>
+                    </div>
+
+                    <div class="sila-card bg-gradient-to-r from-red-100 to-red-200 p-6 rounded-lg hover-scale cursor-pointer" onclick="toggleSilaDetail(2)">
+                        <div class="flex items-center mb-3">
+                            <span class="text-3xl mr-4">⛓️</span>
+                            <h3 class="text-xl font-semibold text-gray-800">Sila Kedua</h3>
+                        </div>
+                        <p class="font-medium text-gray-700">Kemanusiaan yang Adil dan Beradab</p>
+                        <div id="detail-2" class="hidden mt-4 p-4 bg-white rounded-lg">
+                            <p class="text-gray-600 mb-2"><strong>Makna:</strong> Menghargai harkat dan martabat manusia sebagai makhluk Tuhan</p>
+                            <p class="text-gray-600"><strong>Implementasi:</strong> Penegakan HAM, keadilan sosial, dan perlakuan yang adil tanpa diskriminasi</p>
+                        </div>
+                    </div>
+
+                    <div class="sila-card bg-gradient-to-r from-green-100 to-green-200 p-6 rounded-lg hover-scale cursor-pointer" onclick="toggleSilaDetail(3)">
+                        <div class="flex items-center mb-3">
+                            <span class="text-3xl mr-4">🌳</span>
+                            <h3 class="text-xl font-semibold text-gray-800">Sila Ketiga</h3>
+                        </div>
+                        <p class="font-medium text-gray-700">Persatuan Indonesia</p>
+                        <div id="detail-3" class="hidden mt-4 p-4 bg-white rounded-lg">
+                            <p class="text-gray-600 mb-2"><strong>Makna:</strong> Mengutamakan persatuan dan kesatuan bangsa di atas kepentingan golongan</p>
+                            <p class="text-gray-600"><strong>Implementasi:</strong> Bhinneka Tunggal Ika, nasionalisme, dan menjaga keutuhan NKRI</p>
+                        </div>
+                    </div>
+
+                    <div class="sila-card bg-gradient-to-r from-blue-100 to-blue-200 p-6 rounded-lg hover-scale cursor-pointer" onclick="toggleSilaDetail(4)">
+                        <div class="flex items-center mb-3">
+                            <span class="text-3xl mr-4">👥</span>
+                            <h3 class="text-xl font-semibold text-gray-800">Sila Keempat</h3>
+                        </div>
+                        <p class="font-medium text-gray-700">Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan</p>
+                        <div id="detail-4" class="hidden mt-4 p-4 bg-white rounded-lg">
+                            <p class="text-gray-600 mb-2"><strong>Makna:</strong> Kedaulatan rakyat melalui musyawarah mufakat dan demokrasi</p>
+                            <p class="text-gray-600"><strong>Implementasi:</strong> Sistem demokrasi, pemilu, DPR, dan pengambilan keputusan secara musyawarah</p>
+                        </div>
+                    </div>
+
+                    <div class="sila-card bg-gradient-to-r from-purple-100 to-purple-200 p-6 rounded-lg hover-scale cursor-pointer" onclick="toggleSilaDetail(5)">
+                        <div class="flex items-center mb-3">
+                            <span class="text-3xl mr-4">⚖️</span>
+                            <h3 class="text-xl font-semibold text-gray-800">Sila Kelima</h3>
+                        </div>
+                        <p class="font-medium text-gray-700">Keadilan Sosial bagi Seluruh Rakyat Indonesia</p>
+                        <div id="detail-5" class="hidden mt-4 p-4 bg-white rounded-lg">
+                            <p class="text-gray-600 mb-2"><strong>Makna:</strong> Mewujudkan kesejahteraan dan keadilan bagi seluruh rakyat Indonesia</p>
+                            <p class="text-gray-600"><strong>Implementasi:</strong> Pemerataan pembangunan, jaminan sosial, dan kesempatan yang sama untuk semua</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roles Section -->
+        <section id="roles" class="content-section hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="text-3xl mr-3">🏛️</span>
+                    Peran Pancasila dalam Bernegara
+                </h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="role-card bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-lg hover-scale">
+                        <div class="text-4xl mb-4">📜</div>
+                        <h3 class="font-semibold text-gray-800 mb-3">Dasar Hukum</h3>
+                        <p class="text-gray-600 text-sm">Pancasila menjadi sumber dari segala sumber hukum di Indonesia. Semua peraturan perundang-undangan harus sesuai dengan nilai-nilai Pancasila.</p>
+                    </div>
+
+                    <div class="role-card bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-lg hover-scale">
+                        <div class="text-4xl mb-4">🤝</div>
+                        <h3 class="font-semibold text-gray-800 mb-3">Pemersatu Bangsa</h3>
+                        <p class="text-gray-600 text-sm">Menjadi perekat yang menyatukan keberagaman suku, agama, ras, dan budaya dalam bingkai Negara Kesatuan Republik Indonesia.</p>
+                    </div>
+
+                    <div class="role-card bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-lg hover-scale">
+                        <div class="text-4xl mb-4">🎯</div>
+                        <h3 class="font-semibold text-gray-800 mb-3">Panduan Kebijakan</h3>
+                        <p class="text-gray-600 text-sm">Memberikan arah dan pedoman dalam pembuatan kebijakan negara, baik di tingkat pusat maupun daerah.</p>
+                    </div>
+
+                    <div class="role-card bg-gradient-to-br from-yellow-50 to-yellow-100 p-6 rounded-lg hover-scale">
+                        <div class="text-4xl mb-4">⚖️</div>
+                        <h3 class="font-semibold text-gray-800 mb-3">Sistem Peradilan</h3>
+                        <p class="text-gray-600 text-sm">Menjadi landasan moral dan etika dalam sistem peradilan untuk mewujudkan keadilan yang berdasarkan Ketuhanan Yang Maha Esa.</p>
+                    </div>
+
+                    <div class="role-card bg-gradient-to-br from-red-50 to-red-100 p-6 rounded-lg hover-scale">
+                        <div class="text-4xl mb-4">🏫</div>
+                        <h3 class="font-semibold text-gray-800 mb-3">Pendidikan Karakter</h3>
+                        <p class="text-gray-600 text-sm">Menjadi dasar pembentukan karakter bangsa melalui pendidikan Pancasila di semua jenjang pendidikan.</p>
+                    </div>
+
+                    <div class="role-card bg-gradient-to-br from-indigo-50 to-indigo-100 p-6 rounded-lg hover-scale">
+                        <div class="text-4xl mb-4">🌍</div>
+                        <h3 class="font-semibold text-gray-800 mb-3">Hubungan Internasional</h3>
+                        <p class="text-gray-600 text-sm">Menjadi landasan politik luar negeri Indonesia yang bebas aktif dan mengedepankan perdamaian dunia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Implementation Section -->
+        <section id="implementation" class="content-section hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="text-3xl mr-3">⚖️</span>
+                    Implementasi Pancasila dalam Kehidupan Bernegara
+                </h2>
+                
+                <div class="space-y-8">
+                    <div class="implementation-area">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-3">🏛️</span>
+                            Bidang Pemerintahan
+                        </h3>
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Sistem pemerintahan yang demokratis dan berdasarkan hukum</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Pemilihan umum yang jujur dan adil</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Transparansi dan akuntabilitas dalam penyelenggaraan negara</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Penegakan supremasi hukum tanpa diskriminasi</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="implementation-area">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-3">👥</span>
+                            Bidang Sosial Kemasyarakatan
+                        </h3>
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Toleransi dan kerukunan antar umat beragama</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Gotong royong dan solidaritas sosial</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Penghormatan terhadap hak asasi manusia</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Kesetaraan gender dan perlindungan kelompok rentan</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="implementation-area">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-3">💼</span>
+                            Bidang Ekonomi
+                        </h3>
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Ekonomi kerakyatan yang berkeadilan</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Pemerataan pembangunan di seluruh Indonesia</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Koperasi sebagai soko guru perekonomian</li>
+                                <li class="flex items-start"><span class="text-green-500 mr-2">✓</span>Pengelolaan sumber daya alam untuk kemakmuran rakyat</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="content-section hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="text-3xl mr-3">🧠</span>
+                    Kuis Pemahaman Pancasila
+                </h2>
+                
+                <div id="quiz-container">
+                    <div class="quiz-question mb-6">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-4">Pertanyaan <span id="question-number">1</span> dari 10</h3>
+                        <div class="bg-blue-50 p-6 rounded-lg mb-6">
+                            <p id="question-text" class="text-gray-700 font-medium">Sila pertama Pancasila adalah...</p>
+                        </div>
+                        <div id="options-container" class="space-y-3">
+                            <!-- Options will be inserted here -->
+                        </div>
+                        <div class="mt-6 flex justify-between">
+                            <button id="prev-btn" onclick="previousQuestion()" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-2 rounded-lg font-semibold transition-colors" disabled>
+                                ← Sebelumnya
+                            </button>
+                            <button id="next-btn" onclick="nextQuestion()" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors" disabled>
+                                Selanjutnya →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="hidden">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">🎉</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Kuis Selesai!</h3>
+                        <div class="bg-green-100 p-6 rounded-lg mb-6">
+                            <p class="text-lg font-semibold text-green-800">Skor Anda: <span id="final-score">0</span>/10</p>
+                            <p id="score-message" class="text-green-700 mt-2"></p>
+                        </div>
+                        <button onclick="restartQuiz()" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
+                            🔄 Ulangi Kuis
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Aplikasi Pembelajaran Pancasila. Dibuat untuk memahami dasar negara Indonesia.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Quiz data
+        const quizData = [
+            {
+                question: "Sila pertama Pancasila adalah...",
+                options: ["Ketuhanan Yang Maha Esa", "Kemanusiaan yang Adil dan Beradab", "Persatuan Indonesia", "Kerakyatan yang Dipimpin oleh Hikmat"],
+                correct: 0
+            },
+            {
+                question: "Lambang sila kedua Pancasila adalah...",
+                options: ["Bintang", "Rantai", "Pohon Beringin", "Kepala Banteng"],
+                correct: 1
+            },
+            {
+                question: "Pancasila berfungsi sebagai...",
+                options: ["Lagu kebangsaan", "Dasar negara dan ideologi", "Bendera negara", "Mata uang"],
+                correct: 1
+            },
+            {
+                question: "Sila yang mengatur tentang demokrasi adalah sila...",
+                options: ["Pertama", "Kedua", "Ketiga", "Keempat"],
+                correct: 3
+            },
+            {
+                question: "Bhinneka Tunggal Ika berkaitan dengan sila...",
+                options: ["Pertama", "Kedua", "Ketiga", "Kelima"],
+                correct: 2
+            },
+            {
+                question: "Lambang sila kelima Pancasila adalah...",
+                options: ["Padi dan Kapas", "Bintang", "Rantai", "Pohon Beringin"],
+                correct: 0
+            },
+            {
+                question: "Pancasila sebagai dasar negara tercantum dalam...",
+                options: ["UUD 1945 Pasal 33", "Pembukaan UUD 1945", "Batang Tubuh UUD 1945", "Penjelasan UUD 1945"],
+                correct: 1
+            },
+            {
+                question: "Nilai-nilai Pancasila yang mengutamakan kepentingan bersama adalah...",
+                options: ["Individualisme", "Gotong royong", "Liberalisme", "Kapitalisme"],
+                correct: 1
+            },
+            {
+                question: "Implementasi sila keempat dalam kehidupan bernegara adalah...",
+                options: ["Sistem monarki", "Sistem demokrasi dan musyawarah", "Sistem otoriter", "Sistem feodal"],
+                correct: 1
+            },
+            {
+                question: "Pancasila sebagai pandangan hidup bangsa berarti...",
+                options: ["Hanya untuk pemerintah", "Pedoman hidup seluruh rakyat Indonesia", "Hanya untuk militer", "Hanya untuk politisi"],
+                correct: 1
+            }
+        ];
+
+        let currentQuestion = 0;
+        let userAnswers = [];
+        let score = 0;
+
+        // Navigation functions
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+                section.classList.remove('fade-in');
+            });
+
+            // Show selected section
+            const targetSection = document.getElementById(sectionId);
+            targetSection.classList.remove('hidden');
+            setTimeout(() => {
+                targetSection.classList.add('fade-in');
+            }, 10);
+
+            // Update active nav button
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('ring-2', 'ring-white');
+            });
+            event.target.classList.add('ring-2', 'ring-white');
+
+            // Initialize quiz if quiz section is selected
+            if (sectionId === 'quiz') {
+                initializeQuiz();
+            }
+        }
+
+        // Sila detail toggle
+        function toggleSilaDetail(silaNumber) {
+            const detail = document.getElementById(`detail-${silaNumber}`);
+            const allDetails = document.querySelectorAll('[id^="detail-"]');
+            
+            // Hide all other details
+            allDetails.forEach(d => {
+                if (d !== detail) {
+                    d.classList.add('hidden');
+                }
+            });
+
+            // Toggle current detail
+            detail.classList.toggle('hidden');
+            
+            if (!detail.classList.contains('hidden')) {
+                detail.classList.add('slide-in');
+            }
+        }
+
+        // Quiz functions
+        function initializeQuiz() {
+            currentQuestion = 0;
+            userAnswers = [];
+            score = 0;
+            document.getElementById('quiz-container').classList.remove('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            displayQuestion();
+        }
+
+        function displayQuestion() {
+            const question = quizData[currentQuestion];
+            document.getElementById('question-number').textContent = currentQuestion + 1;
+            document.getElementById('question-text').textContent = question.question;
+
+            const optionsContainer = document.getElementById('options-container');
+            optionsContainer.innerHTML = '';
+
+            question.options.forEach((option, index) => {
+                const optionDiv = document.createElement('div');
+                optionDiv.innerHTML = `
+                    <label class="flex items-center p-4 bg-gray-50 hover:bg-gray-100 rounded-lg cursor-pointer transition-colors">
+                        <input type="radio" name="answer" value="${index}" class="mr-3" onchange="selectAnswer(${index})">
+                        <span class="text-gray-700">${option}</span>
+                    </label>
+                `;
+                optionsContainer.appendChild(optionDiv);
+            });
+
+            // Update navigation buttons
+            document.getElementById('prev-btn').disabled = currentQuestion === 0;
+            document.getElementById('next-btn').disabled = true;
+        }
+
+        function selectAnswer(answerIndex) {
+            userAnswers[currentQuestion] = answerIndex;
+            document.getElementById('next-btn').disabled = false;
+        }
+
+        function nextQuestion() {
+            if (currentQuestion < quizData.length - 1) {
+                currentQuestion++;
+                displayQuestion();
+            } else {
+                finishQuiz();
+            }
+        }
+
+        function previousQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                displayQuestion();
+                
+                // Restore previous answer if exists
+                if (userAnswers[currentQuestion] !== undefined) {
+                    const radio = document.querySelector(`input[value="${userAnswers[currentQuestion]}"]`);
+                    if (radio) {
+                        radio.checked = true;
+                        document.getElementById('next-btn').disabled = false;
+                    }
+                }
+            }
+        }
+
+        function finishQuiz() {
+            // Calculate score
+            score = 0;
+            for (let i = 0; i < quizData.length; i++) {
+                if (userAnswers[i] === quizData[i].correct) {
+                    score++;
+                }
+            }
+
+            // Show result
+            document.getElementById('quiz-container').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+            document.getElementById('final-score').textContent = score;
+
+            let message = '';
+            if (score === 10) {
+                message = 'Sempurna! Anda sangat memahami Pancasila! 🌟';
+            } else if (score >= 8) {
+                message = 'Luar biasa! Pemahaman Anda tentang Pancasila sangat baik! 🎯';
+            } else if (score >= 6) {
+                message = 'Bagus! Pemahaman Anda tentang Pancasila cukup baik! 👍';
+            } else if (score >= 4) {
+                message = 'Cukup baik, tapi masih bisa ditingkatkan lagi! 📚';
+            } else {
+                message = 'Perlu belajar lebih lanjut tentang Pancasila. Semangat! 💪';
+            }
+            document.getElementById('score-message').textContent = message;
+        }
+
+        function restartQuiz() {
+            initializeQuiz();
+        }
+
+        // Initialize the app
+        document.addEventListener('DOMContentLoaded', function() {
+            showSection('overview');
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98fd79ce74d1fe8a',t:'MTc2MDY3OTc3OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
